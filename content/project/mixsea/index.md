@@ -3,11 +3,12 @@
 
 title: "mixsea: a python module for turbulence analysis of ocean observations"
 summary: ""
-authors: [Jesse Cusack, Gunnar Voet]
-tags: []
+authors:
+tags: [code]
 categories: []
-date: 2020-12-05T14:13:04-05:00
-weight: 2
+# date: 2020-12-05T14:13:04-05:00
+show_date: false
+weight: 10
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
