@@ -5,43 +5,35 @@ date: 2022-10-24
 type: landing
 
 sections:
-  - block: resume-biography-3
+  - block: resume-biography
     id: about
     content:
       # A file name within `data/authors/`
       username: me
-      headings:
-        about: Biography
-    design:
-      name:
-        size: md
-      avatar:
-        size: medium
-        shape: circle
-  - block: portfolio
+  - block: markdown
+    content:
+      text: |-
+        ### Interests
+
+        - Physical oceanography
+        - Ice-ocean interaction
+        - Flow-topography interaction
+        - Turbulent mixing
+
+        ### Education
+
+        - PhD in Ocean and Earth Science, University of Southampton, 2018
+        - MSc in Atmosphere, Oceans and Climate, University of Reading, 2013
+        - MPhys Physics, University of Manchester, 2012
+  - block: markdown
     id: projects
     content:
       title: Projects
-      filters:
-        folders:
-          - project
-      sort_by: weight
-      sort_ascending: true
-      default_button_index: 0
-      buttons:
-        - name: All
-          tag: '*'
-        - name: Oceanography
-          tag: oceanography
-        - name: Ice
-          tag: ice
-        - name: Code
-          tag: code
-      archive:
-        enable: false
-    design:
-      columns: 2
-      fallback_icon: globe-americas
+      text: |-
+        - Bottom boundary layer submesoscale dynamics off the coast of Vietnam
+        - Ocean-driven ice melt at marine terminating glaicers
+        - Submesoscale processes in mesoscale eddies
+        - mixsea: a python module for turbulence analysis of ocean observations
   - block: gallery
     id: gallery
     content:
@@ -64,16 +56,12 @@ sections:
         exclude_featured: true
     design:
       view: citation
-  - block: contact-info
+  - block: markdown
     id: contact
     content:
       title: Contact
-      connect_title: Get in touch
-      email: jesse.cusack@oregonstate.edu
-      address:
-        lines:
-          - College of Earth, Ocean, and Atmospheric Sciences
-          - Oregon State University
-          - Corvallis, OR, United States
-      map_url: https://www.openstreetmap.org/?mlat=44.568221&mlon=-123.281027#map=17/44.568221/-123.281027
+      text: |-
+        [jesse.cusack@oregonstate.edu](mailto:jesse.cusack@oregonstate.edu)
+
+        College of Earth, Ocean, and Atmospheric Sciences, Oregon State University, Corvallis, OR ([map](https://www.openstreetmap.org/?mlat=44.568221&mlon=-123.281027#map=17/44.568221/-123.281027))
 ---

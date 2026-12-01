@@ -21,11 +21,11 @@ pnpm dev                      # local preview at http://localhost:1313 (search o
 
 | What | File |
 | --- | --- |
-| Homepage sections | `content/_index.md` |
-| Bio, education, links | `data/authors/me.yaml` |
+| Homepage sections, including interests, education, project list and contact | `content/_index.md` |
+| Bio and links | `data/authors/me.yaml` |
 | Photo | `assets/media/authors/me.jpg` |
 | Gallery photos | `assets/media/albums/misc/` |
-| Publications, projects | `content/publication/`, `content/project/` |
+| Publications, project pages | `content/publication/`, `content/project/` |
 | Menu, appearance | `config/_default/menus.yaml`, `config/_default/params.yaml` |
 
 ## Updating

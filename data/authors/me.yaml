@@ -22,20 +22,3 @@ links:
   - icon: brands/github
     url: https://github.com/jessecusack
     label: GitHub
-
-interests:
-  - Physical oceanography
-  - Ice-ocean interaction
-  - Flow-topography interaction
-  - Turbulent mixing
-
-education:
-  - degree: PhD in Ocean and Earth Science
-    institution: University of Southampton
-    year: 2018
-  - degree: MSc in Atmosphere, Oceans and Climate
-    institution: University of Reading
-    year: 2013
-  - degree: MPhys Physics
-    institution: University of Manchester
-    year: 2012
