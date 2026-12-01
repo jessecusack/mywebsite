@@ -16,6 +16,9 @@ date: '2019-12-01'
 publishDate: '2023-11-07T06:51:26.684137Z'
 publication_types:
 - article-journal
-publication: '*Oceanography*'
-doi: 10.5670/oceanog.2019.424
+publication:
+  name: 'Oceanography'
+hugoblox:
+  ids:
+    doi: 10.5670/oceanog.2019.424
 ---

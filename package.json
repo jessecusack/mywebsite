@@ -1,0 +1,19 @@
+{
+  "name": "jessecusack-website",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.25.1",
+  "description": "Personal research website",
+  "scripts": {
+    "dev": "hugo server --disableFastRender --renderToMemory",
+    "build": "hugo --minify && pnpm run pagefind",
+    "pagefind": "pagefind --site public"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "pagefind": "^1.6.0",
+    "preact": "^10.29.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

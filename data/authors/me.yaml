@@ -1,0 +1,41 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Jesse Cusack
+  given: Jesse
+  family: Cusack
+role: Assistant Professor
+bio: |
+  I am an [Assistant Professor in Physical Oceanography at Oregon State University](https://ceoas.oregonstate.edu/people/jesse-cusack). I am interested in ocean physics over length scales from turbulence (millimeters) to mesoscale eddies (hundreds of kilometers) and their impact on Earth's climate. My approach combines high resolution in situ observations with numerical simulations. I practice open science by making my analysis and software [available online](https://github.com/jessecusack).
+
+affiliations:
+  - name: Oregon State University
+
+links:
+  - icon: at-symbol
+    url: /#contact
+    label: Contact me
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=ilT_1fQAAAAJ&hl=en
+    label: Google Scholar
+  - icon: brands/github
+    url: https://github.com/jessecusack
+    label: GitHub
+
+interests:
+  - Physical oceanography
+  - Ice-ocean interaction
+  - Flow-topography interaction
+  - Turbulent mixing
+
+education:
+  - degree: PhD in Ocean and Earth Science
+    institution: University of Southampton
+    year: 2018
+  - degree: MSc in Atmosphere, Oceans and Climate
+    institution: University of Reading
+    year: 2013
+  - degree: MPhys Physics
+    institution: University of Manchester
+    year: 2012

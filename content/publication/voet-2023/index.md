@@ -14,6 +14,9 @@ date: '2023-06-01'
 publishDate: '2023-11-07T06:51:26.694113Z'
 publication_types:
 - article-journal
-publication: '*Journal of Physical Oceanography*'
-doi: 10.1175/JPO-D-22-0220.1
+publication:
+  name: 'Journal of Physical Oceanography'
+hugoblox:
+  ids:
+    doi: 10.1175/JPO-D-22-0220.1
 ---

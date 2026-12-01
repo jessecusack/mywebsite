@@ -14,8 +14,11 @@ date: '2023-01-01'
 publishDate: '2023-11-07T06:51:26.680584Z'
 publication_types:
 - article-journal
-publication: '*Geophysical Research Letters*'
-doi: 10.1029/2022GL102426
+publication:
+  name: 'Geophysical Research Letters'
+hugoblox:
+  ids:
+    doi: 10.1029/2022GL102426
 tags:
 - buoyant plumes
 - cryosphere

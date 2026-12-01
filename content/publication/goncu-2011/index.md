@@ -12,6 +12,9 @@ date: '2011-01-01'
 publishDate: '2023-11-07T06:51:26.687450Z'
 publication_types:
 - article-journal
-publication: '*Soft Matter*'
-doi: 10.1039/c0sm01408g
+publication:
+  name: 'Soft Matter'
+hugoblox:
+  ids:
+    doi: 10.1039/c0sm01408g
 ---

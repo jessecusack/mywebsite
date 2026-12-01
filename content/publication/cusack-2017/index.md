@@ -9,8 +9,11 @@ date: '2017-04-01'
 publishDate: '2023-11-07T06:51:26.670400Z'
 publication_types:
 - article-journal
-publication: '*Journal of Physical Oceanography*'
-doi: 10.1175/JPO-D-16-0153.1
+publication:
+  name: 'Journal of Physical Oceanography'
+hugoblox:
+  ids:
+    doi: 10.1175/JPO-D-16-0153.1
 tags:
 - In situ oceanic observations
 - Internal waves

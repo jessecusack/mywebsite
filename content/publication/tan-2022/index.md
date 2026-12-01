@@ -13,8 +13,11 @@ date: '2022-06-01'
 publishDate: '2023-11-07T06:51:26.690763Z'
 publication_types:
 - article-journal
-publication: '*Journal of Fluid Mechanics*'
-doi: 10.1017/jfm.2022.212
+publication:
+  name: 'Journal of Fluid Mechanics'
+hugoblox:
+  ids:
+    doi: 10.1017/jfm.2022.212
 tags:
 - hydraulic control
 - ocean circulation
